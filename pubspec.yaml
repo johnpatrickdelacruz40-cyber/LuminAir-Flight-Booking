@@ -1,0 +1,46 @@
+name: luminair
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Packages required by the main.dart code
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.19.0 # Used for date formatting
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Package required for generating the app icon
+  flutter_launcher_icons: "^0.13.1"
+  hive_generator: ^2.0.1 
+
+# --- ASSET CONFIGURATION ---
+flutter:
+  uses-material-design: true
+
+  # Declare the main assets folders for use in main.dart (like the logo in login/home screens)
+  assets:
+    - assets/
+    - assets/icon/ # Dedicated folder for the app icon source
+
+# --- APP LAUNCHER ICON CONFIGURATION ---
+flutter_launcher_icons:
+  # Crucial: This tells the tool to replace the default Android icon named 'launcher_icon'
+  android: "launcher_icon" 
+  ios: true
+  # IMPORTANT: This path MUST point exactly to your PNG file.
+  image_path: "assets/icon/LuminAirIcon.png" 
+  min_sdk_android: 21
+  remove_alpha_ios: true
